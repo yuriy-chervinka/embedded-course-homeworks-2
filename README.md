@@ -5,3 +5,4 @@ New repo organized as a **monorepo** containing independent projects
 | Project                | Dir          |
 | :--------------------- | :----------- |
 | `Module 2 Miniproject` | *mod_2_proj* |
+| `Module 3.1`           | *mod_3.1* |
