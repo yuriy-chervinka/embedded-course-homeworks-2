@@ -6,3 +6,4 @@ New repo organized as a **monorepo** containing independent projects
 | :--------------------- | :----------- |
 | `Module 2 Miniproject` | *mod_2_proj* |
 | `Module 3.1`           | *mod_3.1* |
+| `Module 3.2`           | *mod_3.2* |
